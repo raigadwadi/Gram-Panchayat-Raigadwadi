@@ -1,63 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap');
 
-/* सुंदर मराठी फॉन्ट */
 * {
-  font-family: 'Noto Sans Devanagari', sans-serif;
+  box-sizing: border-box;
 }
 
 body {
-  font-size: 16px;
+  font-family: 'Noto Sans Devanagari', sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+h1 { font-size: 30px; }
+h2 { font-size: 23px; }
+h3 { font-size: 17px; }
+
+p, li, td, th {
+  font-size: 13px;
   line-height: 1.8;
-  font-weight: 400;
 }
 
-/* मुख्य शीर्षक */
-.brand-title {
-  font-size: 25px;
-  font-weight: 800;
+nav a {
+  font-size: 13px;
+  font-weight: 600;
 }
 
-.brand-subtitle {
-  font-size: 15px;
-  font-weight: 500;
-}
-
-/* विभागांची शीर्षके */
-.section-heading h2 {
-  font-size: 27px;
-  font-weight: 800;
-  line-height: 1.6;
-}
-
-/* सामान्य मजकूर */
-p, li, td {
-  font-size: 16px;
-  line-height: 1.9;
-}
-
-/* कार्डमधील शीर्षके */
-.service-card h3,
-.person-card h3 {
-  font-size: 19px;
-  font-weight: 700;
-}
-
-/* सूचना पट्टी */
-.notice-strip {
-  font-size: 15px;
-  line-height: 2;
-}
-
-/* मोबाईलसाठी */
 @media (max-width: 600px) {
-  .brand-title {
-    font-size: 19px;
-  }
-
-  .section-heading h2 {
-    font-size: 21px;
-  }
-
-  p, li, td {
-    font-size: 14px;
-  }
+  body { font-size: 13px; }
+  h1 { font-size: 24px; }
+  h2 { font-size: 20px; }
+  h3 { font-size: 16px; }
+  p, li, td, th { font-size: 12px; }
 }
